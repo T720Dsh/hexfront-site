@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#241f19"><meta name="description" content="HEXFRONT 暗阵：六边形暗棋战术游戏。暗中布阵，同时结算。">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="暗阵">
+<title>HEXFRONT 暗阵</title><link rel="stylesheet" href="style.css"></head>
+<body class="on-start">
+<!-- Start + settings screens: classical Greek / Roman temple (user 2026-11-30). -->
+<div id="startScreen" class="bauhaus">
+  <!-- s1 sun disc, s2/s3 colonnades, s4 pediment, s5 meander floor band, s6 laurel ring -->
+  <div class="bh-bg" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i></div>
+  <div class="bh-panel" id="menuMain">
+    <h1 class="bh-title">HEXFRONT<span>暗阵</span></h1>
+    <p class="bh-sub">六边形 · 暗棋 · 同时结算</p>
+    <button class="bh-btn red" id="continue">继续战役</button>
+    <button class="bh-btn blue" id="openLevels">选择关卡</button>
+    <button class="bh-btn white" id="openRoster">角色仓库</button>
+    <button class="bh-btn yellow" id="openSettings">设置</button>
+    <button class="bh-btn white" id="openTutorial">游戏教程</button>
+    <a class="bh-btn black" href="online.html">双人联机</a>
+    <p id="offlineStatus" role="status" aria-live="polite">检查离线资源…</p>
+    <p class="bh-ver"><span id="version">v1.0.0</span> · <a href="../index.html">官网</a></p>
+  </div>
+  <div class="bh-panel wide" id="menuLevels" hidden>
+    <h2 class="bh-h2">选择关卡</h2>
+    <div id="levelGrid"></div>
+    <button class="bh-btn black small" data-back>返回</button>
+  </div>
+  <div class="bh-panel wide" id="menuRoster" hidden>
+    <h2 class="bh-h2">角色仓库 <span id="coins" class="bh-coins"></span></h2>
+    <div id="rosterTabs"></div>
+    <div id="rosterGrid"></div>
+    <p id="rosterSoon" class="bh-soon"></p>
+    <button class="bh-btn black small" data-back>返回</button>
+  </div>
+  <div class="bh-panel wide" id="menuRules" hidden>
+    <h2 class="bh-h2">游戏教程</h2>
+    <div class="rules">
+      <section data-art="goal"><h3>目标</h3><p><b>达阵</b>：任一单位走进敌方底线（远端金色的一排）就立即获胜。回合结束时如果有敌人贴在它旁边，这次达阵不算。全歼敌军也算胜利。</p></section>
+      <section data-art="deploy"><h3>部署</h3><p>开局把单位放到己方底部高亮格。敌人看不到你的部署，你也看不到敌人的。「自动补齐」可一键放好。</p></section>
+      <section data-art="orders"><h3>每回合做什么</h3><p>单位按常备指令自动行动：<b>前进</b>（默认，自动开火，否则向前推进）、<b>固守</b>、<b>回营</b>（回己方营地每回合回 1 血）。只有需要时才点单位改指令；什么都不做直接「结束回合」也可以。</p></section>
+      <section data-art="cp"><h3>军令点</h3><p>一回合指令要花军令点：撤退 2、集火 1、技能 2、虚张 1。军令点随回合增加，有指挥官时 +1。</p></section>
+      <section data-art="encircle"><h3>围剿与侧击</h3><p>单位身边贴着 2 个以上敌人时被<b>围剿</b>：每多 1 个敌人，受到的伤害 +50%。从背后攻击是<b>侧击</b>，伤害 ×1.5。动画里会弹出「围剿×N +伤害」「侧击」标签。</p></section>
+      <section data-art="vision"><h3>视野</h3><p>进入视野的敌人会显示兵种模型和血量；伪装或假目标显示为「?」路牌。顶部敌方侧栏：「?」是还没发现的敌人，「✖」是已击毁。</p></section>
+      <section><h3>连续作战</h3><p>默认开启。点一次「结束回合」后，回合会自动接着打，底栏进度条走满就进入下一回合。遇到需要你决定的事会自动暂停并说明原因，同一类事每局只停一次。点任何单位或按钮立即暂停，空格键继续。</p></section>
+      <section data-art="panels"><h3>侧栏</h3><p>底部我方侧栏点头像等于点战场上的单位，顶部敌方侧栏点头像查看已知情报。同一方出现多个相同兵种时，会用 Ⅰ Ⅱ Ⅲ 标注区分；回放期间血条会跟着动画实时变化。</p></section>
+      <section data-art="flag"><h3>揭旗模式</h3><p>设置里选「揭旗」。部署时暗中指定一名单位扛<b>帅旗</b>（不指定则由最靠后的单位携带），帅旗被击毁即败。敌方单位只有<b>贴身</b>才能认出帅旗，认出后双方都能看到。本回合开始时还没被敌人识别的单位开火有<b>伏击</b> +50% 伤害。揭旗模式没有塌陷。达阵会立即获胜。</p></section>
+      <section data-art="lethal"><h3>致命一击</h3><p>血量归零的单位<b>立即阵亡</b>，不会再打出反击。所以抢先打出致死伤害很重要；没被打死的一方仍会在射程内反击。</p></section>
+      <section><h3>同格遭遇</h3><p>走进一个<b>事先没发现</b>的敌人所在格，双方会挤在同一格里，各自站一边。原本就在那里的一方先打出半次伤害，之后两人可以在格内互相攻击。已经看见的敌人仍然会挡路。</p></section>
+      <section><h3>渗透兵与迫击炮</h3><p><b>渗透兵</b>每局可瞬移两次，最远 3 格，适合绕到敌后打狙击手和医疗兵。<b>迫击炮</b>射程 2 到 4 格，炮弹越过墙和掩体，但打不到相邻格。</p></section>
+      <section><h3>地雷</h3><p>第 13 关起，部署时可以在中间三行埋 1 到 2 颗雷，只有自己看得见。踩雷会掉血、减速并暴露位置，但<b>不会致死</b>，最多打到剩 1 血。工兵踩上去会直接排掉。</p></section>
+      <section data-art="collapse"><h3>塌陷</h3><p>中后期底线会逐行塌陷，站在塌陷行上的单位会阵亡；达阵区随之向内移动。红色闪烁的行下回合塌陷。</p></section>
+    </div>
+    <button class="bh-btn black small" data-back>返回</button>
+  </div>
+  <div class="bh-panel" id="menuSettings" hidden>
+    <h2 class="bh-h2">设置</h2>
+    <label class="bh-field">关卡 <select id="tier"></select></label>
+    <label class="bh-field">玩法 <select id="gameMode"><option value="CLASSIC">经典 · 达阵</option><option value="FLAG">揭旗 · 暗藏帅旗</option></select></label>
+    <label class="bh-field">配兵（第 5 关起） <select id="army"><option value="A">均衡</option><option value="B">重装推进</option><option value="C">情报狙击</option><option value="D">渗透突击</option></select></label>
+    <label class="bh-field">教程 <button class="bh-btn small" id="resetTutorial" type="button">重新显示新手引导</button></label>
+    <div class="save-tools"><button class="bh-btn small" id="exportSave" type="button">导出存档</button><label class="bh-btn small" for="importSave">导入存档<input id="importSave" type="file" accept="application/json" hidden></label><small id="saveMsg"></small></div>
+    <label class="bh-field">总音量 <input type="range" id="vol-master" min="0" max="100" step="5"></label>
+    <label class="bh-field">音乐 <input type="range" id="vol-music" min="0" max="100" step="5"></label>
+    <label class="bh-field">音效 <input type="range" id="vol-sfx" min="0" max="100" step="5"></label>
+    <label class="bh-field">连续作战 <select id="autoPlay"><option value="on">开启（遇到情况自动暂停）</option><option value="off">关闭（每回合手动结束）</option></select></label>
+    <label class="bh-field">动态背景 <select id="motion"><option value="on">开启</option><option value="off">关闭</option></select></label>
+    <button class="bh-btn red" id="start">开始对局</button>
+    <button class="bh-btn black small" data-back>返回</button>
+  </div>
+</div>
+<!-- Battlefield: full screen. The backdrop style changes with the level. -->
+<div id="game">
+  <div id="backdrop" class="style-CLASSICAL" aria-hidden="true"><i></i><i></i><i></i></div>
+  <canvas id="board" aria-label="六边形棋盘"></canvas>
+  <header id="topbar"><button id="menuBtn" title="返回主菜单">☰</button><button id="helpBtn" title="教程：页面上每个位置是做什么的">? 教程</button><div id="hud"></div></header>
+  <nav id="enemyBar" class="ubar foe-bar" aria-label="敌方单位"></nav>
+  <aside id="lesson" hidden></aside>
+  <aside id="logPanel" class="open"><button id="logToggle" title="展开 / 收起战报">战报 ◀</button><ol id="log"></ol></aside>
+  <aside id="cmdPanel" aria-label="单位指令">
+    <div id="unitinfo">点击我方单位</div>
+    <div id="actions"></div>
+    <div id="orderBox"><ol id="orders"></ol><button id="clear" title="清空本回合命令">清空</button></div>
+  </aside>
+  <footer id="dock">
+    <nav id="allyBar" class="ubar ally-bar" aria-label="我方单位"></nav>
+    <div id="dockRight"><div id="speed" title="回合动画速度"></div><button id="autoToggle" type="button">连续作战 开</button><div id="autoBar" aria-hidden="true"><i></i></div><button id="end" disabled>结束回合 ▶</button></div>
+  </footer>
+  <section id="result" hidden></section>
+</div>
+<script type="module" src="src/render/main.js"></script>
+<script type="module" src="src/render/offline.js"></script>
+</body></html>

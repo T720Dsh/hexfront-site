@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#241f19"><meta name="description" content="HEXFRONT 暗阵：六边形暗棋战术游戏。暗中布阵，同时结算。">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="暗阵">
+<title>HEXFRONT 暗阵 · 双人联机</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="game">
+  <div id="backdrop" class="style-CLASSICAL" aria-hidden="true"><i></i><i></i><i></i></div>
+  <canvas id="board" aria-label="六边形棋盘"></canvas>
+  <header id="topbar"><a id="menuBtn" href="index.html" title="返回主菜单" style="display:grid;place-items:center;text-decoration:none">☰</a><div id="hud">未加入对局</div><p id="wait"></p></header>
+  <nav id="enemyBar" class="ubar foe-bar" aria-label="敌方单位"></nav>
+  <aside id="logPanel" class="open"><button id="logToggle" title="展开 / 收起战报">战报 ◀</button><ol id="log"></ol></aside>
+  <div id="lobby" class="classical-lite"><div class="bh-panel">
+    <h2 class="bh-h2">双人联机</h2>
+    <label class="bh-field">关卡 <select id="tier"></select></label>
+    <label class="bh-field">玩法 <select id="gameMode"><option value="CLASSIC">经典 · 达阵</option><option value="FLAG">揭旗 · 暗藏帅旗</option></select></label>
+    <label class="bh-field">A 方配兵 <select id="armyA"><option value="A">均衡</option><option value="B">重装推进</option><option value="C">情报狙击</option></select></label>
+    <label class="bh-field">B 方配兵 <select id="armyB"><option value="A">均衡</option><option value="B" selected>重装推进</option><option value="C">情报狙击</option></select></label>
+    <button class="bh-btn red" id="create">创建对局（我是 A 方）</button>
+    <p id="invite" hidden>把这条链接发给对手：<br><input id="inviteUrl" readonly style="width:100%"></p>
+  </div></div>
+  <aside id="cmdPanel" aria-label="单位指令">
+    <div id="unitinfo">点击我方单位</div>
+    <div id="actions"></div>
+    <div id="orderBox"><ol id="orders"></ol><button id="clear">清空</button></div>
+  </aside>
+  <footer id="dock">
+    <nav id="allyBar" class="ubar ally-bar" aria-label="我方单位"></nav>
+    <div id="dockRight"><button id="autoToggle" type="button">连续作战 开</button><div id="autoBar" aria-hidden="true"><i></i></div><button id="end" disabled>提交命令 ▶</button></div>
+  </footer>
+  <section id="result" hidden></section>
+</div>
+<script type="module" src="src/render/online.js"></script>
+<script type="module" src="src/render/offline.js"></script>
+</body></html>

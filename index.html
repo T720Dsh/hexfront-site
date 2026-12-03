@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HEXFRONT 暗阵 · 六边形暗棋战术游戏</title><meta name="description" content="暗中布阵，同时结算。HEXFRONT 暗阵是一款六边形暗棋战术游戏：25 关战役、两种玩法、双人联机，电脑和手机都能玩。">
+<meta name="theme-color" content="#241f19"><link rel="icon" href="img/icon-512.png"><link rel="apple-touch-icon" href="img/icon-512.png">
+<meta property="og:type" content="website"><meta property="og:title" content="HEXFRONT 暗阵 · 六边形暗棋战术游戏"><meta property="og:description" content="暗中布阵，同时结算。HEXFRONT 暗阵是一款六边形暗棋战术游戏：25 关战役、两种玩法、双人联机，电脑和手机都能玩。"><meta property="og:image" content="https://t720dsh.github.io/hexfront-site/img/og.png"><meta property="og:url" content="https://t720dsh.github.io/hexfront-site/"><link rel="canonical" href="https://t720dsh.github.io/hexfront-site/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="play/manifest.webmanifest">
+<link rel="stylesheet" href="styles.css"></head>
+<body><a class="skip" href="#main">跳到正文</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="HEXFRONT 暗阵 首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><b>HEXFRONT</b> 暗阵</a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html#how">玩法</a>
+    <a href="guide.html">指南</a>
+    <a href="index.html#download">下载</a>
+    <a href="changelog.html">更新</a>
+    <a class="nav-play" href="play/index.html">立即开玩</a>
+  </nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="shapes" aria-hidden="true">
+  <!-- sun disc · pediment · colonnade · altar plinth · meander band -->
+  <i class="shape s-tri"></i><i class="shape s-circle"></i>
+  <i class="shape s-bars"><i></i><i></i><i></i></i>
+  <i class="shape s-square"></i><i class="shape s-hex"></i>
+</div>
+<div class="wrap">
+  <p class="hero-eyebrow">六边形暗棋战术 · 暗中布阵 · 同时结算</p>
+  <h1 class="hero-logo"><span class="en">HEXFRONT</span><span class="zh">暗阵</span></h1>
+  <p class="tagline">六边形 · 暗棋 · 同时结算</p>
+  <p class="release-status" role="status">1.0.0 待上线候选版 · 商店版筹备中</p>
+  <p class="hero-lead">双方暗中排兵布阵，看不见对方的部署。每回合同时下令、同时结算。敌军揭晓的那一刻，就是胜负开始的地方。</p>
+  <p class="hero-cta"><a class="btn btn-red btn-big" href="play/index.html">立即开玩</a> <a class="btn btn-yellow btn-big" href="#download">下载</a></p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <p class="kicker">为什么好玩</p><h2>三个关键词</h2>
+  <div class="grid g3">
+    <article class="card"><span class="card-icon ci-circle" aria-hidden="true"></span><h3>暗中布阵</h3><p>部署只有你自己看得见。把狙击手藏在哪、谁去打头阵，全凭你判断对手会怎么想。</p></article>
+    <article class="card"><span class="card-icon ci-square" aria-hidden="true"></span><h3>同时结算</h3><p>双方暗中下令，提交后统一结算。每回合都是一次互相猜测。</p></article>
+    <article class="card"><span class="card-icon ci-tri" aria-hidden="true"></span><h3>上手很快</h3><p>部队会按常备指令自动推进、自动开火。你只需要在关键时刻下令：固守、回营、撤退、集火。</p></article>
+  </div>
+</div></section>
+
+<section class="section section-alt" id="how"><div class="wrap">
+  <p class="kicker">怎么玩</p><h2>四步上手</h2>
+  <div class="grid g4">
+    <article class="card step"><span class="step-num">1</span><h3>暗中部署</h3><p>在己方底部高亮格摆放部队，敌人看不到。也可以一键「自动补齐」。</p></article>
+    <article class="card step"><span class="step-num">2</span><h3>自动推进</h3><p>部队默认「前进」：射程内有敌人就开火，没有就往前走。</p></article>
+    <article class="card step"><span class="step-num">3</span><h3>关键下令</h3><p>花军令点下达一回合指令：撤退、集火、技能、虚张。改为固守或回营不花军令。</p></article>
+    <article class="card step"><span class="step-num">4</span><h3>看回放</h3><p>每回合结束后逐个回放单位行动：开火、命中、阵亡、揭晓，一目了然。</p></article>
+  </div>
+  <p><a class="btn btn-blue" href="guide.html">阅读完整玩法指南</a></p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <p class="kicker">两种玩法</p><h2>经典达阵 · 揭旗</h2>
+  <div class="grid g3" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+    <article class="mode mode-red"><span class="tag">经典</span><h3>达阵</h3><ul class="ticks"><li>任一单位冲进敌方底线（远端金色一排）</li><li>冲进去的那一回合就获胜；敌人贴身会拦下</li><li>中后期底线逐行塌陷，逼着双方交战</li><li>全歼敌军也算胜利</li></ul></article>
+    <article class="mode mode-blue"><span class="tag">揭旗</span><h3>暗藏帅旗</h3><ul class="ticks"><li>暗中指定一名单位扛帅旗，帅旗阵亡即败</li><li>敌人只有贴身才能认出谁扛旗</li><li>还没被发现的单位开火，伏击伤害 +50%</li><li>没有塌陷；达阵同样立即获胜</li></ul></article>
+  </div>
+</div></section>
+
+<section class="section section-dark"><div class="wrap">
+  <p class="kicker">40 关战役</p><h2>十一种建筑风格</h2>
+  <p>前 6 关是教学关，在演武场里逐个教会推进、交火、常备指令、军令点、视野和地形。第 7 关起进入正式战役，每 2–3 关换一种建筑风格：从只有 5 列宽、两种兵的小地图，一路打到 11×9 的完整战场和 12 个兵种。每一段关卡都有自己的建筑风格、地形细节和配乐。</p>
+  <div class="styles">
+    <article class="style-card"><div class="style-art art-classic" aria-hidden="true"></div><div class="style-body"><h3>古典 · 第 7–9 关</h3><p>白石广场与月桂柱廊。</p></div></article>
+    <article class="style-card"><div class="style-art art-china" aria-hidden="true"></div><div class="style-body"><h3>古中国 · 第 10–12 关</h3><p>青瓦长街、朱雀门与飞檐亭台。</p></div></article>
+    <article class="style-card"><div class="style-art art-persia" aria-hidden="true"></div><div class="style-body"><h3>古波斯 · 第 13–15 关</h3><p>千柱宫、蓝釉拱门与天堂花园。</p></div></article>
+    <article class="style-card"><div class="style-art art-khmer" aria-hidden="true"></div><div class="style-body"><h3>高棉石窟 · 第 16–18 关</h3><p>雨林晨雾中的五塔石庙与盘根回廊。</p></div></article>
+    <article class="style-card"><div class="style-art art-meso" aria-hidden="true"></div><div class="style-body"><h3>中美洲金字塔 · 第 19–21 关</h3><p>丛林正午的阶梯神庙与球场石阶。</p></div></article>
+    <article class="style-card"><div class="style-art art-nordic" aria-hidden="true"></div><div class="style-body"><h3>北地木构 · 第 22–24 关</h3><p>极光下的峡湾、长屋与木板教堂。</p></div></article>
+    <article class="style-card"><div class="style-art art-baroque" aria-hidden="true"></div><div class="style-body"><h3>巴洛克 · 第 25–27 关</h3><p>金穹圣殿与镜厅回廊。</p></div></article>
+    <article class="style-card"><div class="style-art art-gothic" aria-hidden="true"></div><div class="style-body"><h3>哥特 · 第 28–30 关</h3><p>玫瑰窗大教堂与钟楼墓园。</p></div></article>
+    <article class="style-card"><div class="style-art art-deco" aria-hidden="true"></div><div class="style-body"><h3>装饰艺术 · 第 31–33 关</h3><p>日落下的退台天际线与扇形光芒。</p></div></article>
+    <article class="style-card"><div class="style-art art-brutalist" aria-hidden="true"></div><div class="style-body"><h3>粗野主义 · 第 34–36 关</h3><p>阴天里的清水混凝土巨大悬挑。</p></div></article>
+    <article class="style-card"><div class="style-art art-mega" aria-hidden="true"></div><div class="style-body"><h3>巨构 · 第 37–40 关</h3><p>无尽塔群与混凝土峡谷。</p></div></article>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <p class="kicker">游戏画面</p><h2>截图</h2>
+  <div class="shots">
+    <figure class="shot"><div class="frame"><img src="img/shot-menu.png" width="1600" height="900" loading="lazy" alt="古典神庙风格的游戏主菜单：石柱与日轮装饰、大理石面板的鎏金按钮"></div><figcaption>主菜单</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shot-deploy.png" width="1600" height="900" loading="lazy" alt="部署阶段：己方底部高亮格中摆放像素人物部队"></div><figcaption>暗中部署</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shot-battle.png" width="1600" height="900" loading="lazy" alt="战斗中的六边形战场，上方是敌方侧栏，下方是我方侧栏，右侧是指令面板"></div><figcaption>战场全景</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shot-combat.png" width="1600" height="900" loading="lazy" alt="回合回放中狙击手的光束击中敌人，弹出伤害数字和围剿加成标签"></div><figcaption>交火回放</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shot-flag.png" width="1600" height="900" loading="lazy" alt="揭旗模式：扛帅旗的单位头顶有一面小旗"></div><figcaption>揭旗模式</figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="img/shot-roster.png" width="1600" height="900" loading="lazy" alt="角色仓库：按兵种筛选的像素角色卡片"></div><figcaption>角色仓库</figcaption></figure>
+  </div>
+  <div class="mobile-row">
+    <figure class="shot shot-phone"><div class="frame"><img src="img/shot-mobile.png" width="390" height="844" loading="lazy" alt="手机竖屏上的战场：棋盘铺满屏幕，底部是我方单位和结束回合按钮"></div><figcaption>手机版</figcaption></figure>
+    <div><h3>手机上同样好玩</h3><p>手机竖屏、横屏、平板都有专门的布局：棋盘铺满屏幕，指令面板只在选中单位时从底部弹出，战报收成一个小按钮。首次联网打开并完成离线资源下载后，单人模式才可离线游玩；双人联机需要网络。</p></div>
+  </div>
+</div></section>
+
+<section class="section section-alt" id="download"><div class="wrap">
+  <p class="kicker">下载</p><h2>在哪儿玩</h2>
+  <div class="dl-list">
+    <article class="card"><h3><span class="card-icon ci-circle" aria-hidden="true"></span>网页版</h3><p>打开浏览器就能玩，不用安装。进度保存在本机浏览器里。</p><a class="btn btn-red" href="play/index.html">在浏览器中开玩</a></article>
+    <article class="card"><h3><span class="card-icon ci-square" aria-hidden="true"></span>电脑版</h3><p>用 Chrome 或 Edge 打开游戏，点地址栏右侧的「安装」，可安装为独立窗口的网页版应用；离线资源下载完成后，断网可玩单人模式。</p><p>也可以下载 Windows 便携版：解压后双击「启动暗阵.cmd」。</p><a class="btn btn-blue" href="downloads/HEXFRONT-Windows.zip">下载 Windows 便携版</a></article>
+    <article class="card"><h3><span class="card-icon ci-tri" aria-hidden="true"></span>Android 安装包</h3>
+      <p>直接下载 APK 安装，不用经过应用商店，装上就是全屏应用，断网也能玩单人模式。</p>
+      <a class="btn btn-red" href="downloads/HEXFRONT-Android.apk">下载 Android 版 APK</a>
+      <p><small>安装时系统可能提示「未知来源」：在设置里允许本次安装即可。还没有上 Google Play。</small></p></article>
+    <article class="card"><h3><span class="card-icon ci-circle" aria-hidden="true"></span>macOS 版</h3>
+      <p>解压后双击「暗阵.app」。首次打开请右键选择「打开」以通过系统提示。</p>
+      <a class="btn btn-blue" href="downloads/HEXFRONT-Mac.zip">下载 macOS 版</a>
+      <p><small>用 Chrome 或 Edge 打开；没有安装时用默认浏览器。未签名，也没有上 Mac App Store。</small></p></article>
+    <article class="card"><h3><span class="card-icon ci-hex" aria-hidden="true"></span>单文件版</h3>
+      <p>一个 HTML 文件就是整个游戏，双击即开，不需要安装、不需要联网。适合拷到别处玩。</p>
+      <a class="btn btn-yellow" href="downloads/HEXFRONT.html" download>下载单文件版</a>
+      <p><small>单文件版不含双人联机。</small></p></article>
+    <article class="card"><h3><span class="card-icon ci-square" aria-hidden="true"></span>手机版（免安装）</h3>
+      <p><b>iPhone / iPad：</b></p><ol class="inline-steps"><li>用 Safari 打开游戏</li><li>点「分享」</li><li>选「添加到主屏幕」</li></ol>
+      <p><b>Android：</b></p><ol class="inline-steps"><li>用 Chrome 打开游戏</li><li>点菜单</li><li>选「安装应用」</li></ol>
+      <div class="badges"><span class="badge-soon" aria-disabled="true">App Store<small>商店版筹备中</small></span><span class="badge-soon" aria-disabled="true">Google Play<small>商店版筹备中，可先用上面的 APK</small></span></div>
+    </article>
+  </div>
+  <div class="release-box" id="latest-release" aria-live="polite"><h3>最新版本</h3><p data-status>正在读取版本信息…</p></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="footer-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="footer-grid">
+    <div><b>HEXFRONT 暗阵</b><p>六边形暗棋战术游戏。暗中布阵，同时结算，揭晓敌军的那一刻决定胜负。</p><p>创作者：<strong>鹿径</strong></p></div>
+    <ul><li><a href="guide.html">玩法指南</a></li><li><a href="changelog.html">更新日志</a></li><li><a href="index.html#download">下载</a></li></ul>
+    <ul><li><a href="privacy.html">隐私政策与用户协议</a></li><li><span>支持渠道待配置（候选版）</span></li></ul>
+  </div>
+  <p class="copy">© <span id="year">2026</span> HEXFRONT 暗阵 · 创作者 鹿径。保留所有权利。</p>
+</div></footer>
+<script src="main.js" defer></script>
+</body></html>

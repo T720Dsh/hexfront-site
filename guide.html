@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>玩法指南 · HEXFRONT 暗阵</title><meta name="description" content="HEXFRONT 暗阵完整玩法指南：部署、常备指令、军令点、兵种克制、视野、围剿、达阵与揭旗模式。">
+<meta name="theme-color" content="#241f19"><link rel="icon" href="img/icon-512.png"><link rel="apple-touch-icon" href="img/icon-512.png">
+<meta property="og:type" content="website"><meta property="og:title" content="玩法指南 · HEXFRONT 暗阵"><meta property="og:description" content="HEXFRONT 暗阵完整玩法指南：部署、常备指令、军令点、兵种克制、视野、围剿、达阵与揭旗模式。"><meta property="og:image" content="img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css"></head>
+<body><a class="skip" href="#main">跳到正文</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="HEXFRONT 暗阵 首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><b>HEXFRONT</b> 暗阵</a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html#how">玩法</a>
+    <a href="guide.html" aria-current="page">指南</a>
+    <a href="index.html#download">下载</a>
+    <a href="changelog.html">更新</a>
+    <a class="nav-play" href="play/index.html">立即开玩</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="page-head"><div class="wrap"><h1>玩法指南</h1><p>从第一次部署到联机对战，需要知道的规则都在这里。游戏内顶部「? 教程」和主菜单「游戏教程」里也能随时查看。</p></div></div>
+<div class="wrap layout">
+<nav class="toc" aria-label="目录"><h2>目录</h2><ol>
+  <li><a href="#goal">胜利目标</a></li><li><a href="#deploy">暗中部署</a></li><li><a href="#turn">回合与结算</a></li><li><a href="#orders">常备指令</a></li>
+  <li><a href="#cp">军令点</a></li><li><a href="#units">十二个兵种</a></li><li><a href="#vision">视野与揭晓</a></li><li><a href="#combat">伤害、围剿与侧击</a></li>
+  <li><a href="#terrain">地形与塌陷</a></li><li><a href="#flag">揭旗模式</a></li><li><a href="#campaign">战役与角色</a></li><li><a href="#online">双人联机</a></li><li><a href="#ui">界面说明</a></li><li><a href="#faq">常见问题</a></li>
+</ol></nav>
+<article class="prose">
+<section id="goal"><h2>胜利目标</h2>
+<p><b>经典模式（达阵）</b>：让任一单位走进敌方底线（远端发金光的一排），<b>当回合立即获胜</b>。回合结束时如果有敌方单位贴在它旁边，这次达阵不算。</p>
+<p>全歼敌军同样获胜。到第 30 回合仍未分出胜负时，依次比较剩余兵力价值、剩余血量、造成的伤害。</p>
+<p><b>揭旗模式</b>见<a href="#flag">下文</a>。</p></section>
+<section id="deploy"><h2>暗中部署</h2>
+<p>开局双方各自在己方底部高亮格摆放部队，<b>互相看不见</b>。前排适合重装兵、步枪兵，后排适合狙击手、医疗兵。点已放置的单位可以收回，「自动补齐」会帮你放好剩下的。</p>
+<div class="note">第 1–4 关双方兵力相同、地图很小，适合熟悉规则；从第 5 关起可以在设置里选择 24 点的预设配兵：均衡、重装推进、情报狙击。</div></section>
+<section id="turn"><h2>回合与结算</h2>
+<p>每回合双方同时下令，然后同时结算，顺序是：技能 → 移动 → 攻击 → 地形 → 阵亡 → 塌陷 → 回合结束。两个单位抢同一格时都不动；交换位置会失败。</p>
+<p>结算后会逐个回放单位行动，可在右下角切换 1×、2×、4× 或跳过，空格键也能跳过。</p></section>
+<section id="orders"><h2>常备指令</h2>
+<p>每个单位都有一个常备姿态，不用每回合操作：</p>
+<ul><li><b>前进</b>（默认）：射程内有看得见的敌人就自动攻击最佳目标，否则向敌方底线推进。</li>
+<li><b>固守</b>：原地加固，防御提高；在己方营地内且 2 格内没有敌人时每回合回 1 血。</li>
+<li><b>回营</b>：退回己方营地，到达后每回合回 1 血。</li></ul>
+<p>切换姿态不花军令点，切换后一直保持，直到你再改。</p></section>
+<section id="cp"><h2>军令点</h2>
+<p>一回合指令要花军令点（每回合刷新）：</p>
+<ul><li><b>撤退</b> 2：后退一格，只能在敌方半场使用。</li><li><b>集火</b> 1：指定这回合的攻击目标。</li><li><b>技能</b> 2：使用兵种技能。</li><li><b>虚张</b> 1：在 3 格内放一个假目标，全局最多 3 次。</li></ul>
+<p>军令点从 3 开始，每 4 回合 +1，最多 6；场上有指挥官时再 +1。</p></section>
+<section id="units"><h2>十二个兵种</h2>
+<p>步枪兵、重装兵、轻步兵、狙击手、机枪手、爆破兵、工兵、电子战、侦察兵、伞兵、医疗兵、指挥官。每个兵种有自己的血量、攻击、防御、射程和视野，并互相克制，例如狙击手对重装兵造成双倍伤害，重装兵克制轻步兵和侦察兵。点战场上或侧栏里的单位可以查看具体数值。</p></section>
+<section id="vision"><h2>视野与揭晓</h2>
+<p>敌人进入你任一单位的视野后，回合结束时会被识别，显示兵种模型和血量。伪装的单位和虚张的假目标显示为「?」路牌。离开视野的敌人会逐渐失去信息。</p>
+<p>顶部的敌方侧栏里，「?」是还没发现的敌人，「✖」是已击毁的敌人。点已发现的敌人可以查看当前已知情报。</p></section>
+<section id="combat"><h2>伤害、围剿与侧击</h2>
+<ul><li><b>围剿</b>：一个单位身边贴着 2 个以上敌人时，每多 1 个敌人，它受到的伤害 +50%。侧栏会标出「被围剿×N」，回放会弹出「围剿 +伤害」。</li>
+<li><b>侧击</b>：从目标背后攻击，伤害 ×1.5。</li>
+<li><b>反击</b>：被攻击单位若在射程内且满足反击条件，会以一半攻击力反击；并非只有近战单位才能反击。</li></ul></section>
+<section id="terrain"><h2>地形与塌陷</h2>
+<ul><li><b>掩体</b>：提高防御。</li><li><b>高地</b>：射程和视野 +1。</li><li><b>泥地</b>：减速。</li><li><b>墙</b>：不能通行，工兵可以拆除。</li></ul>
+<p>经典模式中后期，双方底线会从外向内逐行塌陷。塌陷结算时，单位会先尝试向可用相邻格位移；无法位移时才会阵亡。即将塌陷的一行会提前一回合闪红。</p></section>
+<section id="flag"><h2>揭旗模式</h2>
+<p>在设置或联机大厅里选择「揭旗」。</p>
+<ul><li>部署时点「指定帅旗」，再点一名已放置的单位让它扛旗。不指定时由最靠后的单位携带。帅旗被击毁即败。</li>
+<li>敌人<b>只有在回合结束时贴身</b>才能认出谁扛着帅旗。认出后双方都看得见，部队会优先集火它。</li>
+<li><b>伏击</b>：本回合开始时还没被敌人识别的单位开火，伤害 +50%。</li>
+<li>没有塌陷。达阵同样立即获胜。</li></ul></section>
+<section id="campaign"><h2>战役与角色</h2>
+<p>战役共 25 关，难度由浅入深。胜利解锁下一关，并获得<b>军饷</b>：胜利 20 + 4×关卡号，首次通关再 +30；平局 12；失败 8。</p>
+<p>主菜单的<b>角色仓库</b>里有 20 名像素角色，每名属于一个兵种。角色只改变外观、不改变属性，所以联机对战始终公平。角色可以通过通关或用军饷招募获得，每个兵种可以选一名「出战」外观。</p></section>
+<section id="online"><h2>双人联机</h2>
+<p>双人联机需要网络和已配置的同源对战服务；仅部署静态网页不能联机。服务开通后，主菜单点「双人联机」，选择关卡、玩法和双方配兵后创建对局，将邀请链接仅发给对手。双方各自暗中部署，回合内都提交命令后才结算。当前回合时限为 45 秒，连续 3 次超时判负。候选版的断线、刷新及重连恢复仍需上线验收，请勿假定刷新后能恢复对局。</p></section>
+<section id="ui"><h2>界面说明</h2>
+<ul><li>顶部：菜单、教程、回合、军令点、目标提示、关卡名。</li><li>顶部下方：敌方单位侧栏。</li><li>左侧：战报，可收起。</li><li>右侧：选中单位的信息和指令。</li><li>底部：我方单位侧栏（点头像即选中）、回放速度、结束回合。</li></ul>
+<p>手机上，指令面板只在选中单位时从底部弹出，战报收成一个按钮。</p></section>
+<section id="faq"><h2>常见问题</h2>
+<h3>进度保存在哪里？</h3><p>保存在你这台设备的浏览器里。清除浏览器数据会清除进度。</p>
+<h3>可以离线玩吗？</h3><p>可以。首次联网打开并完成离线资源下载后，游戏会缓存到本机，之后可断网玩单人模式；联机需要网络。</p>
+<h3>没有声音？</h3><p>浏览器要求先有一次点击才能播放声音。点任意按钮后就会有音效和音乐，设置里可以调音量。</p>
+<h3>需要付费吗？</h3><p>不需要。所有关卡和玩法都免费，角色只改外观。</p></section>
+</article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="footer-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="footer-grid">
+    <div><b>HEXFRONT 暗阵</b><p>六边形暗棋战术游戏。暗中布阵，同时结算，揭晓敌军的那一刻决定胜负。</p></div>
+    <ul><li><a href="guide.html">玩法指南</a></li><li><a href="changelog.html">更新日志</a></li><li><a href="index.html#download">下载</a></li></ul>
+    <ul><li><a href="privacy.html">隐私政策与用户协议</a></li><li><span>支持渠道待配置（候选版）</span></li></ul>
+  </div>
+  <p class="copy">© <span id="year">2026</span> HEXFRONT 暗阵 · 创作者 鹿径。保留所有权利。</p>
+</div></footer>
+<script src="main.js" defer></script>
+</body></html>
